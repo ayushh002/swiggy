@@ -1,4 +1,6 @@
-> Lecture-1
+> I have divided this whole react project into multiple fragements which contains detailed description of what i had done and what are the things seperated in many fragements so that it can be clearly understood:
+
+> Fragement 1
 
   : Whenever we visit a website (request a website with its url), the data can be loaded in two ways:
     a. client side:
@@ -15,7 +17,7 @@
 
 -------------------------------------------------------------------------------------------------------
 
-  > Lecture-2
+  > Fragement 2
 
   : We are making restaurants dine out in the `home.js` and for that we need the restaurants data so we will be searching it in `tester.html` using any of the hotel name: line no. - 14805.
   : Then after making the dineout page for the home. we will be making `/restaurant` page for the Food Delivery Option.
@@ -37,7 +39,7 @@
 
 -----------------------------------------------------------------------------------------------------
 
-  > Lecture-3
+  > Fragement 3
 
   : We are making routes for the previously discussed swiggy/restaurants page and then different dynamic data for each restaurant page.
 
@@ -61,13 +63,13 @@
 
 -----------------------------------------------------------------------------------------------------
 
-  > Lecture-4
+  > Fragement 4
 
   : We are making the UI for a particular restaurant which open upon clicking any restaurant. When we are making the recommended or veg items or non veg items we can see that there are many cards inside recommended or veg or others so we have figured out one way of filtering out cards and that is the `title` attribute inside each card - `groupedCard.cardGroupMap.REGULAR.cards`. It means we are displaying that card whose title is given.
 
 -----------------------------------------------------------------------------------------------------
  
-  > Lecture-5
+  > Fragement 5
 
   : We are implementing the feature of filtering out the data based on veg and non veg buttons - we can acheive this by filtering the menu cards one the basic of a flag variable which is already there in each menu API data by the name of `isVeg` if the item is Veg. We will create two buttons one for veg another for non-veg.
     -> Three cases:
@@ -95,7 +97,7 @@
 
 ------------------------------------------------------------------------------------------------
 
-  > Lecture-6:
+  > Fragement 6
   
   : We will create cart functionality using Redux Global state i.e, ADD to cart button functionality.
 
